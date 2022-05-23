@@ -1,1 +1,8 @@
-Welcome to the term-project wiki!
+![](https://cdn-irec.r-99.com/sites/default/files/imagecache/300o/product-images/177292/7XzZl3idjkKzlprP6u3itw.jpeg)  
+**"Где карта, Билли?"** - игровой навык голосового помощника Яндекс Алиса. Код написан на python 3.7.   
+
+***
+## Работа с кодом  
+При использовании API с Python понадобится библиотека: `requests`. С её помощью можно выполнять действия, необходимые для использования любого общедоступного API.
+Установите библиотеку любым удобным вам способом, например, с помощью pip:  
+`python3 -m pip install requests`
